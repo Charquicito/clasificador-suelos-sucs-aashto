@@ -159,6 +159,4 @@ Las referencias normativas del reporte no implican certificación de cumplimient
 
 ---
 
-**Clasificador SUCS-AASHTO  v1.5 — precisión decimal** · GEOGROUP, FIC–UNI  
-Documentación original: Tomy Brayan Tanta Verastegui.  
-Contacto institucional según la configuración distribuida: geogrupo@uni.edu.pe.
+**Clasificador SUCS-AASHTO  v1.5 — precisión decimal** · GEOGROUP, FIC–UNI   
