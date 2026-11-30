@@ -2380,6 +2380,4 @@ La documentación no modifica el código fuente, el Excel, la configuración ni 
 
 ---
 
-**Clasificador SUCS-AASHTO v1.5 — precisión decimal** · GEOGROUP, FIC–UNI  
-Documentación original: Tomy Brayan Tanta Verastegui.
-Contacto institucional: geogrupo@uni.edu.pe.
+**Clasificador SUCS-AASHTO v1.5 — precisión decimal** · GEOGROUP, FIC–UNI
