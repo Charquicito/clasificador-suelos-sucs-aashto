@@ -93,7 +93,7 @@ Para otra muestra, conserva una copia del Excel anterior, reemplaza los datos en
 
 | Finos en base SUCS (P200) | Informe PDF | Cu y Cc para SUCS |
 |---|---|---|
-| Menos de 5 % | 1 hoja vertical: curva granulométrica | Aplican |
+| Menos de 5 % | 2 hojas: curva granulométrica y la misma curva en A4 horizontal | Aplican |
 | 5 % a 12 %, inclusive | 2 hojas: carta de Casagrande y curva en A4 horizontal | Aplican |
 | Más de 12 % | 1 hoja vertical: carta de Casagrande | No aplican (`N/A`) |
 
