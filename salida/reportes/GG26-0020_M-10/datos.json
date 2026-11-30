@@ -1,0 +1,473 @@
+{
+  "base_sucs": {
+    "P75": 100.0,
+    "P4": 54.94,
+    "P200": 7.06,
+    "P4_original": 54.94,
+    "P200_original": 7.059999999999988,
+    "normalizada": false,
+    "verificada": true,
+    "coeficientes": {
+      "d10": 0.0982389110622725,
+      "d30": 0.34640384446382755,
+      "d60": 6.379913745414424,
+      "cu": 64.94283860058536,
+      "cc": 0.19145515282971065
+    },
+    "aviso": null,
+    "puntos_curva": [
+      {
+        "diametro": 75.0,
+        "pasante": 100.0,
+        "tamiz": "3\""
+      },
+      {
+        "diametro": 50.0,
+        "pasante": 95.53,
+        "tamiz": "2\""
+      },
+      {
+        "diametro": 37.5,
+        "pasante": 87.1,
+        "tamiz": "1 1/2\""
+      },
+      {
+        "diametro": 25.0,
+        "pasante": 82.57,
+        "tamiz": "1\""
+      },
+      {
+        "diametro": 19.0,
+        "pasante": 77.61,
+        "tamiz": "3/4\""
+      },
+      {
+        "diametro": 12.7,
+        "pasante": 69.44,
+        "tamiz": "1/2\""
+      },
+      {
+        "diametro": 9.5,
+        "pasante": 65.93,
+        "tamiz": "3/8\""
+      },
+      {
+        "diametro": 6.35,
+        "pasante": 59.93,
+        "tamiz": "1/4\""
+      },
+      {
+        "diametro": 4.75,
+        "pasante": 54.94,
+        "tamiz": "N°4"
+      },
+      {
+        "diametro": 2.0,
+        "pasante": 44.86,
+        "tamiz": "N°10"
+      },
+      {
+        "diametro": 0.85,
+        "pasante": 41.31,
+        "tamiz": "N°20"
+      },
+      {
+        "diametro": 0.425,
+        "pasante": 33.76,
+        "tamiz": "N°40"
+      },
+      {
+        "diametro": 0.15,
+        "pasante": 14.61,
+        "tamiz": "N°100"
+      },
+      {
+        "diametro": 0.075,
+        "pasante": 7.06,
+        "tamiz": "N°200"
+      }
+    ],
+    "coeficientes_estimados": false,
+    "nota_coeficientes": "Finos [5 % – 12 %]: Cu y Cc aplican y aplica la carta de plasticidad.",
+    "estado_coeficientes": "CALCULADOS",
+    "fracciones": {
+      "grava": 45.06,
+      "arena": 47.88,
+      "finos": 7.06
+    },
+    "frontera_redondeo": false,
+    "cu_reporte": "64.94",
+    "cc_reporte": "0.19",
+    "fracciones_reporte": {
+      "grava": "45.06",
+      "arena": "47.88",
+      "finos": "7.06"
+    }
+  },
+  "pasantes_originales": {
+    "P4": 54.94,
+    "P10": 44.86,
+    "P40": 33.75999999999999,
+    "P200": 7.059999999999988
+  },
+  "pasantes": {
+    "P4": 54.94,
+    "P10": 44.86,
+    "P40": 33.76,
+    "P200": 7.06
+  },
+  "fracciones": {
+    "grava": 45.06,
+    "arena": 47.88,
+    "finos": 7.06
+  },
+  "coeficientes": {
+    "d10": 0.0982389110622725,
+    "d30": 0.34640384446382755,
+    "d60": 6.379913745414424,
+    "cu": 64.94283860058536,
+    "cc": 0.19145515282971065
+  },
+  "tabla_granulometrica": [
+    {
+      "tamiz": "3\"",
+      "abertura": "75",
+      "abertura_num": 75.0,
+      "masa_retenida_g": 0.0,
+      "pct_pasa": "100.00",
+      "pct_pasa_original": 100.0,
+      "pct_pasa_num": 100.0,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "2\"",
+      "abertura": "50",
+      "abertura_num": 50.0,
+      "masa_retenida_g": 44.69999999999999,
+      "pct_pasa": "95.53",
+      "pct_pasa_original": 95.53,
+      "pct_pasa_num": 95.53,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "1 1/2\"",
+      "abertura": "37.5",
+      "abertura_num": 37.5,
+      "masa_retenida_g": 84.30000000000007,
+      "pct_pasa": "87.10",
+      "pct_pasa_original": 87.1,
+      "pct_pasa_num": 87.1,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "1\"",
+      "abertura": "25",
+      "abertura_num": 25.0,
+      "masa_retenida_g": 45.30000000000001,
+      "pct_pasa": "82.57",
+      "pct_pasa_original": 82.57,
+      "pct_pasa_num": 82.57,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "3/4\"",
+      "abertura": "19",
+      "abertura_num": 19.0,
+      "masa_retenida_g": 49.59999999999994,
+      "pct_pasa": "77.61",
+      "pct_pasa_original": 77.61,
+      "pct_pasa_num": 77.61,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "1/2\"",
+      "abertura": "12.7",
+      "abertura_num": 12.7,
+      "masa_retenida_g": 81.70000000000002,
+      "pct_pasa": "69.44",
+      "pct_pasa_original": 69.44,
+      "pct_pasa_num": 69.44,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "3/8\"",
+      "abertura": "9.5",
+      "abertura_num": 9.5,
+      "masa_retenida_g": 35.09999999999991,
+      "pct_pasa": "65.93",
+      "pct_pasa_original": 65.93,
+      "pct_pasa_num": 65.93,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "1/4\"",
+      "abertura": "6.35",
+      "abertura_num": 6.35,
+      "masa_retenida_g": 60.00000000000007,
+      "pct_pasa": "59.93",
+      "pct_pasa_original": 59.93,
+      "pct_pasa_num": 59.93,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "N°4",
+      "abertura": "4.75",
+      "abertura_num": 4.75,
+      "masa_retenida_g": 49.90000000000002,
+      "pct_pasa": "54.94",
+      "pct_pasa_original": 54.94,
+      "pct_pasa_num": 54.94,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "N°10",
+      "abertura": "2",
+      "abertura_num": 2.0,
+      "masa_retenida_g": 100.79999999999998,
+      "pct_pasa": "44.86",
+      "pct_pasa_original": 44.86,
+      "pct_pasa_num": 44.86,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "N°20",
+      "abertura": "0.85",
+      "abertura_num": 0.85,
+      "masa_retenida_g": 35.49999999999997,
+      "pct_pasa": "41.31",
+      "pct_pasa_original": 41.31,
+      "pct_pasa_num": 41.31,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "N°30",
+      "abertura": "0.59",
+      "abertura_num": 0.59,
+      "masa_retenida_g": null,
+      "pct_pasa": "-",
+      "pct_pasa_original": null,
+      "pct_pasa_num": null,
+      "estado_pasante": "NO_UTILIZADO"
+    },
+    {
+      "tamiz": "N°40",
+      "abertura": "0.425",
+      "abertura_num": 0.425,
+      "masa_retenida_g": 75.50000000000004,
+      "pct_pasa": "33.76",
+      "pct_pasa_original": 33.75999999999999,
+      "pct_pasa_num": 33.76,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "N°60",
+      "abertura": "0.25",
+      "abertura_num": 0.25,
+      "masa_retenida_g": null,
+      "pct_pasa": "-",
+      "pct_pasa_original": null,
+      "pct_pasa_num": null,
+      "estado_pasante": "NO_UTILIZADO"
+    },
+    {
+      "tamiz": "N°100",
+      "abertura": "0.15",
+      "abertura_num": 0.15,
+      "masa_retenida_g": 191.5,
+      "pct_pasa": "14.61",
+      "pct_pasa_original": 14.609999999999985,
+      "pct_pasa_num": 14.61,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "N°140",
+      "abertura": "0.106",
+      "abertura_num": 0.106,
+      "masa_retenida_g": null,
+      "pct_pasa": "-",
+      "pct_pasa_original": null,
+      "pct_pasa_num": null,
+      "estado_pasante": "NO_UTILIZADO"
+    },
+    {
+      "tamiz": "N°200",
+      "abertura": "0.075",
+      "abertura_num": 0.075,
+      "masa_retenida_g": 75.5,
+      "pct_pasa": "7.06",
+      "pct_pasa_original": 7.059999999999988,
+      "pct_pasa_num": 7.06,
+      "estado_pasante": "UTILIZADO"
+    },
+    {
+      "tamiz": "FONDO",
+      "abertura": "—",
+      "abertura_num": 0.0,
+      "masa_retenida_g": 70.6,
+      "pct_pasa": "0.00",
+      "pct_pasa_num": 0.0,
+      "estado_pasante": "FONDO"
+    }
+  ],
+  "fondo": {
+    "tamiz": "FONDO",
+    "abertura_num": 0.0,
+    "masa_retenida_g": 70.6,
+    "porcentaje_retenido": 7.059999999999999,
+    "porcentaje_retenido_acumulado": 100.0,
+    "porcentaje_pasa": 0.0,
+    "fila_excel": 36
+  },
+  "balance_masas": {
+    "masa_total_g": 1000.0,
+    "masa_tamices_g": 929.4,
+    "masa_fondo_g": 70.6,
+    "porcentaje_fondo": 7.059999999999999,
+    "total_excel_g": 1000.0,
+    "verificado": true
+  },
+  "granulometria": {
+    "valida": true,
+    "tamices_utilizados": 14,
+    "tamices_no_utilizados": [
+      "N°30",
+      "N°60",
+      "N°140"
+    ]
+  },
+  "precision": {
+    "decimales": 2,
+    "redondeo": "ROUND_HALF_UP",
+    "tolerancia_linea_A": 0.05,
+    "criterio": "académico"
+  },
+  "muestra": {
+    "proyecto": "SUSTENTACIÓN FINAL",
+    "solicitante": "Joseph Arce",
+    "responsable": "Tomy Tanta",
+    "ubicacion": "Cañete, Lima",
+    "calicata": "C-10",
+    "id": "M-10",
+    "profundidad_m": 1.7,
+    "profundidad_texto": "1.7",
+    "archivo_origen": "GEOCODE_Plantilla.xlsx"
+  },
+  "atterberg": {
+    "estado": "NUMERICO",
+    "estado_ll": "NUMERICO",
+    "estado_lp": "NUMERICO",
+    "es_np": false,
+    "originales": {
+      "LL": 76.0,
+      "LP": 75.85,
+      "IP": 0.15
+    },
+    "ll_num": 76.0,
+    "lp_num": 75.85,
+    "ip_num": 0.15,
+    "ip_para_clasificacion": 0.15,
+    "ll": "76.00",
+    "lp": "75.85",
+    "ip": "0.15"
+  },
+  "sucs": {
+    "estado": "OK",
+    "simbolo": "SP-SM",
+    "nombre": "Arena pobremente gradada con limo",
+    "pasos": [],
+    "advertencias": [],
+    "alternativas": [],
+    "datos_calculados": {
+      "P4": 54.94,
+      "P200": 7.06,
+      "%_grava": 45.06,
+      "%_arena": 47.88,
+      "%_finos": 7.06,
+      "LL": 76.0,
+      "LP": 75.85,
+      "IP": 0.15,
+      "NP": false,
+      "Cu": 64.94283860058536,
+      "Cc": 0.19145515282971065,
+      "grupo_finos": "MH",
+      "usa_carta": true,
+      "P4_original": 54.94,
+      "P200_original": 7.06,
+      "linea_A": 40.88,
+      "linea_U": 61.2,
+      "delta_A": -40.73,
+      "delta_U": -60.0,
+      "tramo_U": "vertical",
+      "fuera_U": false,
+      "cerca_A": false,
+      "cerca_U": false,
+      "cerca_LL50": false,
+      "cerca_IP4": false,
+      "cerca_IP7": false,
+      "margen_frontera": 1.0,
+      "tolerancia_linea_A": 0.05,
+      "sobre_A": false,
+      "aplica_tolerancia_A": false,
+      "grupo_finos_estricto": "MH",
+      "Cu_decision": 64.94,
+      "Cc_decision": 0.19
+    },
+    "advertencias_casagrande": [],
+    "gradacion_cambia_redondeo": false
+  },
+  "aashto": {
+    "estado": "OK",
+    "grupo": "A-1-b",
+    "IG": 0,
+    "clasificacion": "A-1-b(0)",
+    "pasos": [],
+    "datos": {
+      "P10": 44.86,
+      "P40": 33.76,
+      "P200": 7.06,
+      "LL": 76.0,
+      "LP": 75.85,
+      "IP": 0.15,
+      "NP": false,
+      "IG_sin_redondear": 0.0,
+      "P10_decision": 45,
+      "P40_decision": 34,
+      "P200_decision": 7,
+      "LL_decision": 76,
+      "IP_decision": 0
+    },
+    "advertencias": [],
+    "clasificacion_completa": "A-1-b(0)",
+    "ig": 0
+  },
+  "emision": {
+    "codigo": "GG26-0020",
+    "fecha": "28/11/2026",
+    "fecha_texto": "28 de noviembre de 2026",
+    "anio": "2026",
+    "correlativo": 20,
+    "hora": "20:01:52",
+    "fecha_generacion": "29/11/2026"
+  },
+  "reporte": {
+    "institucion": {
+      "universidad": "UNIVERSIDAD NACIONAL DE INGENIERÍA",
+      "facultad": "Facultad de Ingeniería Civil",
+      "grupo": "Grupo Estudiantil de Geotecnia - GEOGROUP",
+      "laboratorio": "Laboratorio Geotécnico"
+    },
+    "titulo": "REPORTE DE CLASIFICACIÓN SUCS-AASHTO",
+    "normas": "ASTM - D2216; D6913; D4318; D2487; D3282",
+    "pie": {
+      "direccion": "Av. Túpac Amaru N° 210, Rímac, Lima 25 - Perú - Apartado Postal 15333 Lima",
+      "telefonos": "(+51) 953 818 718 / (+51) 999 889 638",
+      "correo": "geogrupo@uni.edu.pe",
+      "linkedin": "https://www.linkedin.com/company/geogroup-uni/"
+    },
+    "metadatos_opcionales": {
+      "observacion": "No indicado",
+      "contenido_humedad": "No indicado",
+      "limite_contraccion": "No indicado"
+    }
+  }
+}

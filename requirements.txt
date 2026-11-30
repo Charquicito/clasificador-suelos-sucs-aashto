@@ -1,0 +1,20 @@
+# GEOCODE v1.0 — dependencias externas usadas por GEOCODE_Clasificador_v1.0.ipynb
+# Instalar desde la carpeta principal: python -m pip install -r requirements.txt
+# O, desde una celda Jupyter con el kernel correcto: pip install -r requirements.txt
+
+# Lectura de GEOCODE_Plantilla.xlsx y datos tabulares
+openpyxl
+pandas
+numpy
+
+# Curva granulométrica y carta de plasticidad (SVG / PNG)
+matplotlib
+
+# Generación y compilación de PDF mediante Typst
+typst
+
+# Verificación de que el PDF generado tenga una sola página A4
+pypdf
+
+# Ejecución del archivo .ipynb en Visual Studio Code / Jupyter
+ipykernel

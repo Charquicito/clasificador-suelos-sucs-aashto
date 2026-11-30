@@ -1,0 +1,200 @@
+{
+  "ultimo_por_anio": {
+    "2026": 20
+  },
+  "informes": {
+    "[\"PROYECTO DE INVESTIGACIÓN GEOCODE\",\"C-01\",\"M-1\"]": {
+      "codigo": "GG26-0001",
+      "fecha": "21/11/2026",
+      "fecha_texto": "21 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 1,
+      "hora": "00:38:44",
+      "fecha_generacion": "21/11/2026",
+      "fecha_generacion_texto": "21 de noviembre de 2026"
+    },
+    "[\"PROYECTO DE INVESTIGACIÓN GEOCODE\",\"C-01\",\"M-2\"]": {
+      "codigo": "GG26-0002",
+      "fecha": "21/11/2026",
+      "fecha_texto": "21 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 2,
+      "hora": "19:47:50",
+      "fecha_generacion": "21/11/2026",
+      "fecha_generacion_texto": "21 de noviembre de 2026"
+    },
+    "[\"PROYECTO DE INVESTIGACIÓN GEOCODE\",\"C-01\",\"M-6\"]": {
+      "codigo": "GG26-0003",
+      "fecha": "21/11/2026",
+      "fecha_texto": "21 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 3,
+      "hora": "19:51:05",
+      "fecha_generacion": "21/11/2026",
+      "fecha_generacion_texto": "21 de noviembre de 2026"
+    },
+    "[\"PROYECTO DE INVESTIGACIÓN GEOCODE\",\"C-01\",\"M-12\"]": {
+      "codigo": "GG26-0004",
+      "fecha": "21/11/2026",
+      "fecha_texto": "21 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 4,
+      "hora": "19:54:34",
+      "fecha_generacion": "21/11/2026",
+      "fecha_generacion_texto": "21 de noviembre de 2026"
+    },
+    "[\"PROYECTO DE INVESTIGACIÓN GEOCODE\",\"C-01\",\"M-16\"]": {
+      "codigo": "GG26-0005",
+      "fecha": "21/11/2026",
+      "fecha_texto": "21 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 5,
+      "hora": "20:20:09",
+      "fecha_generacion": "21/11/2026",
+      "fecha_generacion_texto": "21 de noviembre de 2026"
+    },
+    "[\"SUELO GEOGROUP\",\"C-02\",\"M-4\"]": {
+      "codigo": "GG26-0006",
+      "fecha": "21/11/2026",
+      "fecha_texto": "21 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 6,
+      "hora": "20:41:31",
+      "fecha_generacion": "21/11/2026",
+      "fecha_generacion_texto": "21 de noviembre de 2026"
+    },
+    "[\"PRESENTACION FINAL M-19\",\"C-10\",\"M-19\"]": {
+      "codigo": "GG26-0007",
+      "fecha": "21/11/2026",
+      "fecha_texto": "21 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 7,
+      "hora": "20:58:23",
+      "fecha_generacion": "21/11/2026",
+      "fecha_generacion_texto": "21 de noviembre de 2026"
+    },
+    "[\"PRESENTACION FINAL M-9\",\"C-10\",\"M-9\"]": {
+      "codigo": "GG26-0008",
+      "fecha": "24/11/2026",
+      "fecha_texto": "24 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 8,
+      "hora": "19:25:36",
+      "fecha_generacion": "24/11/2026",
+      "fecha_generacion_texto": "24 de noviembre de 2026"
+    },
+    "[\"PRESENTACION FINAL M-18\",\"C-10\",\"M-18\"]": {
+      "codigo": "GG26-0009",
+      "fecha": "24/11/2026",
+      "fecha_texto": "24 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 9,
+      "hora": "19:45:26",
+      "fecha_generacion": "24/11/2026",
+      "fecha_generacion_texto": "24 de noviembre de 2026"
+    },
+    "[\"PRESENTACION FINAL M-13\",\"C-10\",\"M-13\"]": {
+      "codigo": "GG26-0010",
+      "fecha": "24/11/2026",
+      "fecha_texto": "24 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 10,
+      "hora": "19:48:09",
+      "fecha_generacion": "24/11/2026",
+      "fecha_generacion_texto": "24 de noviembre de 2026"
+    },
+    "[\"PRESENTACION FINAL M-16\",\"C-10\",\"M-16\"]": {
+      "codigo": "GG26-0011",
+      "fecha": "24/11/2026",
+      "fecha_texto": "24 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 11,
+      "hora": "20:12:45",
+      "fecha_generacion": "24/11/2026",
+      "fecha_generacion_texto": "24 de noviembre de 2026"
+    },
+    "[\"PRESENTACION FINAL M-14\",\"C-10\",\"M-14\"]": {
+      "codigo": "GG26-0012",
+      "fecha": "24/11/2026",
+      "fecha_texto": "24 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 12,
+      "hora": "20:15:14",
+      "fecha_generacion": "24/11/2026",
+      "fecha_generacion_texto": "24 de noviembre de 2026"
+    },
+    "[\"PRESENTACION FINAL M-11\",\"C-10\",\"M-11\"]": {
+      "codigo": "GG26-0013",
+      "fecha": "24/11/2026",
+      "fecha_texto": "24 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 13,
+      "hora": "20:27:02",
+      "fecha_generacion": "24/11/2026",
+      "fecha_generacion_texto": "24 de noviembre de 2026"
+    },
+    "[\"PRESENTACION FINAL M-06\",\"C-10\",\"M-06\"]": {
+      "codigo": "GG26-0014",
+      "fecha": "28/11/2026",
+      "fecha_texto": "28 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 14,
+      "hora": "16:44:58",
+      "fecha_generacion": "28/11/2026"
+    },
+    "[\"PRESENTACION FINAL M-10\",\"C-10\",\"M-10\"]": {
+      "codigo": "GG26-0015",
+      "fecha": "28/11/2026",
+      "fecha_texto": "28 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 15,
+      "hora": "17:54:51",
+      "fecha_generacion": "28/11/2026"
+    },
+    "[\"PRESENTACION FINAL M-03\",\"C-10\",\"M-03\"]": {
+      "codigo": "GG26-0016",
+      "fecha": "28/11/2026",
+      "fecha_texto": "28 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 16,
+      "hora": "17:58:50",
+      "fecha_generacion": "28/11/2026"
+    },
+    "[\"SUSTENTACIÓN FINAL\",\"C-10\",\"M-11\"]": {
+      "codigo": "GG26-0017",
+      "fecha": "28/11/2026",
+      "fecha_texto": "28 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 17,
+      "hora": "20:29:50",
+      "fecha_generacion": "28/11/2026"
+    },
+    "[\"SUSTENTACIÓN FINAL\",\"C-10\",\"M-18\"]": {
+      "codigo": "GG26-0018",
+      "fecha": "28/11/2026",
+      "fecha_texto": "28 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 18,
+      "hora": "20:39:02",
+      "fecha_generacion": "28/11/2026"
+    },
+    "[\"SUSTENTACIÓN FINAL\",\"C-10\",\"M-03\"]": {
+      "codigo": "GG26-0019",
+      "fecha": "28/11/2026",
+      "fecha_texto": "28 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 19,
+      "hora": "20:41:40",
+      "fecha_generacion": "28/11/2026"
+    },
+    "[\"SUSTENTACIÓN FINAL\",\"C-10\",\"M-10\"]": {
+      "codigo": "GG26-0020",
+      "fecha": "28/11/2026",
+      "fecha_texto": "28 de noviembre de 2026",
+      "anio": "2026",
+      "correlativo": 20,
+      "hora": "20:54:15",
+      "fecha_generacion": "28/11/2026"
+    }
+  }
+}

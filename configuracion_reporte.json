@@ -1,0 +1,23 @@
+{
+  "institucion": {
+    "universidad": "UNIVERSIDAD NACIONAL DE INGENIERÍA",
+    "facultad": "Facultad de Ingeniería Civil",
+    "grupo": "Grupo Estudiantil de Geotecnia - GEOGROUP",
+    "laboratorio": "Laboratorio Geotécnico"
+  },
+  "titulo": "REPORTE DE CLASIFICACIÓN SUCS-AASHTO",
+  "normas": "ASTM - D2216; D6913; D4318; D2487; D3282",
+  "pie": {
+    "direccion": "Av. Túpac Amaru N° 210, Rímac, Lima 25 - Perú - Apartado Postal 15333 Lima",
+    "telefonos": "(+51) 953 818 718 / (+51) 999 889 638",
+    "correo": "geogrupo@uni.edu.pe",
+    "linkedin": "https://www.linkedin.com/company/geogroup-uni/"
+  },
+  "metadatos_opcionales": {
+    "solicitante": null,
+    "ubicacion": null,
+    "observacion": null,
+    "responsable": null,
+    "contenido_humedad": null
+  }
+}
